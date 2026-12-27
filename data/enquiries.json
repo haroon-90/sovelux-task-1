@@ -1,0 +1,149 @@
+{
+  "nextSequence": 14,
+  "enquiries": [
+    {
+      "id": "enq-seed-001",
+      "referenceId": "ENQ-2026-012",
+      "name": "Maya Chen",
+      "email": "maya.chen@northline-logistics.example",
+      "service": "Web Application Development",
+      "message": "We are replacing a set of spreadsheet trackers used by our regional dispatch coordinators with a shared web portal. Needs shipment filtering, role views, and CSV exports for roughly 35 internal staff.",
+      "status": "New",
+      "notes": "",
+      "createdAt": "2026-12-27T06:22:40.835Z",
+      "updatedAt": "2026-12-27T06:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-002",
+      "referenceId": "ENQ-2026-011",
+      "name": "David Okafor",
+      "email": "d.okafor@harborhealth.example",
+      "service": "Mobile App Development",
+      "message": "Looking to build a lightweight companion app for outpatient physiotherapy patients to log daily exercise completion and receive simple reminder notifications on iOS and Android.",
+      "status": "New",
+      "notes": "",
+      "createdAt": "2026-12-26T07:22:40.835Z",
+      "updatedAt": "2026-12-26T07:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-003",
+      "referenceId": "ENQ-2026-010",
+      "name": "Hannah Lindholm",
+      "email": "hannah@fjorback-studio.example",
+      "service": "UI/UX Product Design",
+      "message": "Our B2B invoicing product has grown over four years without a unified design system. We would like an audit of the onboarding and billing flows plus reusable Figma components before Q2 development.",
+      "status": "In Review",
+      "notes": "Design lead reviewing current screens. Prepare rough 4-week discovery estimate.",
+      "createdAt": "2026-12-25T04:22:40.835Z",
+      "updatedAt": "2026-12-26T05:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-004",
+      "referenceId": "ENQ-2026-009",
+      "name": "Tariq Al-Mansoor",
+      "email": "tariq@cedarfreight.example",
+      "service": "API & Backend Systems",
+      "message": "Need assistance consolidating three legacy vendor webhooks into a single reliable REST API service with request logging, retry queues, and clear OpenAPI documentation.",
+      "status": "In Review",
+      "notes": "Requested sample webhook payloads prior to technical scoping call.",
+      "createdAt": "2026-12-24T08:22:40.835Z",
+      "updatedAt": "2026-12-25T06:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-005",
+      "referenceId": "ENQ-2026-008",
+      "name": "Claire Beaumont",
+      "email": "claire.beaumont@atelier-verre.example",
+      "service": "Web Application Development",
+      "message": "Seeking a custom trade-ordering portal where interior designers can check live lead times, save project mood boards, and submit wholesale quotes to our sales desk.",
+      "status": "Contacted",
+      "notes": "Sent intro deck and proposed a 30-minute discovery call for Tuesday afternoon.",
+      "createdAt": "2026-12-22T05:22:40.835Z",
+      "updatedAt": "2026-12-24T03:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-006",
+      "referenceId": "ENQ-2026-007",
+      "name": "Rafael Morales",
+      "email": "r.morales@solisgrid.example",
+      "service": "Cloud & DevOps",
+      "message": "Our staging and production deployments are currently run manually over SSH. We want to move to containerized CI/CD with automated previews, structured logs, and uptime alerts.",
+      "status": "Contacted",
+      "notes": "Initial call completed. Following up with migration phase timeline.",
+      "createdAt": "2026-12-21T07:22:40.835Z",
+      "updatedAt": "2026-12-23T08:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-007",
+      "referenceId": "ENQ-2026-006",
+      "name": "Priya Nair",
+      "email": "priya.nair@kintyre-labs.example",
+      "service": "Technical Discovery",
+      "message": "Before committing engineering budget to a client-facing analytics module, we would like a two-week architecture review to evaluate multi-tenant database design and latency targets.",
+      "status": "New",
+      "notes": "",
+      "createdAt": "2026-12-27T00:22:40.835Z",
+      "updatedAt": "2026-12-27T00:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-008",
+      "referenceId": "ENQ-2026-005",
+      "name": "Owen Pritchard",
+      "email": "owen@breconbooks.example",
+      "service": "Web Application Development",
+      "message": "We run an independent book distributor and need an internal stock lookup and purchase-order tool connected to our existing catalog CSV exports.",
+      "status": "Closed",
+      "notes": "Client chose to defer the build until their warehouse software renewal in autumn.",
+      "createdAt": "2026-12-16T05:22:40.835Z",
+      "updatedAt": "2026-12-20T07:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-009",
+      "referenceId": "ENQ-2026-004",
+      "name": "Nadia Kowalski",
+      "email": "nadia@meadowbrook-events.example",
+      "service": "UI/UX Product Design",
+      "message": "Interested in redesigning our venue booking enquiry flow so event planners can compare room capacities, floor plans, and date availability comfortably on mobile.",
+      "status": "Contacted",
+      "notes": "Shared portfolio examples and booked walkthrough call.",
+      "createdAt": "2026-12-18T08:22:40.835Z",
+      "updatedAt": "2026-12-21T04:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-010",
+      "referenceId": "ENQ-2026-003",
+      "name": "Samuel Boateng",
+      "email": "s.boateng@meridian-agri.example",
+      "service": "Mobile App Development",
+      "message": "Field agronomists need an offline-friendly mobile form to record soil moisture readings, attach crop photos, and sync records back to headquarters when cellular coverage returns.",
+      "status": "In Review",
+      "notes": "Evaluating local-first sync constraints and photo compression requirements.",
+      "createdAt": "2026-12-19T06:22:40.835Z",
+      "updatedAt": "2026-12-22T07:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-011",
+      "referenceId": "ENQ-2026-002",
+      "name": "Elena Rostova",
+      "email": "elena@verve-learning.example",
+      "service": "API & Backend Systems",
+      "message": "We want to expose secure certificate verification endpoints so employers can check course completion IDs programmatically from our learning platform.",
+      "status": "Closed",
+      "notes": "Scoped and moved into active client engagement #PRJ-104.",
+      "createdAt": "2026-12-12T07:22:40.835Z",
+      "updatedAt": "2026-12-17T05:22:40.835Z"
+    },
+    {
+      "id": "enq-seed-012",
+      "referenceId": "ENQ-2026-001",
+      "name": "Benji Takahashi",
+      "email": "benji@kuroda-roasters.example",
+      "service": "Cloud & DevOps",
+      "message": "Experiencing slow response times during morning wholesale ordering peaks. Looking for a brief cloud audit covering database indexing, caching headers, and autoscaling rules.",
+      "status": "Closed",
+      "notes": "Completed one-week audit and handed off prioritized recommendations.",
+      "createdAt": "2026-12-09T03:22:40.835Z",
+      "updatedAt": "2026-12-15T08:22:40.835Z"
+    }
+  ]
+}

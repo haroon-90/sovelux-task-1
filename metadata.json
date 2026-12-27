@@ -1,0 +1,6 @@
+{
+  "name": "Corbel Software — Client Enquiries",
+  "description": "Full-stack client enquiry management application for recording, searching, reviewing, and tracking service enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
